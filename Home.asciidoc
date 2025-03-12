@@ -14,6 +14,11 @@ endif::[]
 This guide serves as an opinionated best practice for how a library project 
 should use Maven. It has lots of examples which can be used as template for projects.
 
+{nbsp} +
+{nbsp} +
+
+toc::[]
+
 ## Recommendation 1: Use Maven CI Friendly versioning
 
 Using the https://maven.apache.org/guides/mini/guide-maven-ci-friendly.html[feature] introduced with Maven 3.5
@@ -54,6 +59,19 @@ be using some buildpack or what not to build a docker image. In such environment
 `unzip` may not be available, so for these type of projects use of the Maven Wrapper might be obstructed. 
 In such situation you might want to investigate using the wrapper in the mode with a checked-in
 binary JAR as this mode does not require any external tools.
+
+== Recommendation 3: Use BouncyCastle option for signing, not the GnuPG 
+
+
+If you want to publish into Maven Central then the artifacts must be signed.
+Back in the days you would need to rely on the build host having the https://www.gnupg.org/[GnuPG] binary
+available. This was a real hassle in more ways than one. For every new version of GnuPG they
+would change something that would make it more secure but which quite often meant that unattended usage
+(like in a CI pipeline) would break.
+
+Nowadays, the https://maven.apache.org/plugins/maven-gpg-plugin/[Maven PGP Plugin] supports
+Bouncy Castle as an alternative. This is pure java and is bundled with the plugin. Much more stable
+and much more reliable. Use it!
 
 
 == Examples
