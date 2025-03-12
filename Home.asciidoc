@@ -1,0 +1,20 @@
+= Modern Maven
+:toc:
+:toclevels: 3
+:toc-placement!:
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
+
+This guide serves as an opinionated best practice for how a library project 
+should use Maven. It has lots of examples which can be used as template for projects.
+
+## Recommendation 1: Use Maven CI Friendly versioning
+
+
+
