@@ -33,5 +33,26 @@ Note, that for multi-module projects which use the _Maven CI Friendly Versioning
 the https://www.mojohaus.org/flatten-maven-plugin/[Flatten Maven Plugin] too. Don't worry about this. 
 It works well. And it will not be necessary in Maven 4.
 
+== Recommendation 2: Use the Maven Wrapper
+
+
+There is really no reason _not_ to use the https://maven.apache.org/wrapper/[Maven Wrapper] these days.. at least
+for library projects. It makes you independent of the Maven version supplied by your build host. 
+
+Yes, in theory it means that a Maven distribution package needs to be downloaded and unpacked for every CI job
+execution. However, on a platform like GitHub, such assets are cached and not actually fetched from afar.
+Using the Linux `time` command I get 80 milliseconds used for the download of Maven and 70 
+milliseconds used for unpacking it. In other words: negligible. Don't worry about it.
+
+To be fair, the Wrapper actually has some dependencies of its own: 
+* `wget` (alternatively `curl`) must be available in the PATH.
+* `unzip` must be available in the PATH.
+
+but these requirements are typically easy to fulfill for library projects. By contrast, for app projects, you might 
+be using some buildpack or what not to build a docker image. In such environment the `wget` and
+`unzip` may not be available, so for these type of projects use of the Maven Wrapper might be obstructed. 
+In such situation you might want to investigate using the wrapper in the mode with a checked
+binary JAR as this mode does not require any external tools.
+
 
 == Examples
