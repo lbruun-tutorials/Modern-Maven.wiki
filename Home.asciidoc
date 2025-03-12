@@ -22,7 +22,7 @@ toc::[]
 ## Recommendation 1: Use Maven CI Friendly versioning
 
 Using the https://maven.apache.org/guides/mini/guide-maven-ci-friendly.html[feature] introduced with Maven 3.5
-makes your release process soooo much simpler. No more https://maven.apache.org/maven-release/maven-release-plugin/index.html[Release Plugin],
+makes your release process soooo much simpler _and_ faster. No more https://maven.apache.org/maven-release/maven-release-plugin/index.html[Release Plugin],
 no more https://www.mojohaus.org/versions/versions-maven-plugin/index.html[Versions Plugin].
 
 Instead, just use your CI platform's _Release_ feature. 
