@@ -130,7 +130,9 @@ The scm url above applies to GitHub, not necessarily your CI platform. Change ac
 ```text
 ${ci.project.url}/-/tree/${project.scm.tag}?ref_type=tags
 ```
+
 TIP: fsfd asdfwes rfower
 asdf saf.
+
 
 == Examples
