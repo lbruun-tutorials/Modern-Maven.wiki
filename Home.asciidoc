@@ -73,5 +73,56 @@ Nowadays, the https://maven.apache.org/plugins/maven-gpg-plugin/[Maven PGP Plugi
 Bouncy Castle as an alternative. This is pure java and is bundled with the plugin. Much more stable
 and much more reliable. Use it!
 
+== Recommendation 4: Always add source and javadocs
+
+When you publish your library to a remote Maven Repository Server then be sure always to add
+source and javadocs too. This is required for publishing to Maven Central but it is simply
+best practice to do it even for in-house publication. In very rare circumstances you can have
+a justification for not doing so. But that should be an exception.
+
+The <<examples>> presented here produce the javadoc on every push. This is intentional. You want
+to know early if there is a failure in the javadoc production rather than waiting to figure this
+out until you are in an actual release cycle. In DevOps world the mantra often heard is that the
+`main` branch should always be kept in a buildable (and deployable) state. Well, that applies to the
+javadocs too.
+
+
+== Recommendation 5: Add artifact traceability
+
+Have you ever been tasked with looking at a Java project made not by you and then 
+wondered where a particular dependency comes from?  Now, if the 
+### Artifact traceability
+
+Ever wondered where a dependency comes from? What project has produced this? 
+Sometimes, in a large organization, it can be really difficult to track down which project has produced say
+`com.acme.utils:fancy:1.9.2`. Therefore, your POM must have URLs that can lead back to 
+where the project is hosted. This is best practice regardless if you are publishing to Central (where it is 
+mandatory) or publishing in-house. 
+
+But wait. Project's sometime move. In particular on in-house GitLab, Bitbucket, etc, I've seen this a lot. But 
+it happens on public GitHub projects too.
+When this happens there are a lot of places where it needs to be changed.
+This repository promotes the idea that this information should be supplied by your CI system 
+instead of being static text in your POM.
+
+All in all we have:
+```xml
+<properties>
+  ...
+  <ci.scm.tag>HEAD</ci.scm.tag> <!-- placeholder: set dynamically by the CI system -->
+</properties>
+
+<scm>
+    <tag>${ci.scm.tag}</tag>
+    <url>${ci.project.url}/tree/${project.scm.tag}</url>
+</scm>
+```
+
+The scm url above applies to GitHub, not necessarily your CI platform. Change accordingly. For example, for GitLab it would be:
+
+```text
+${ci.project.url}/-/tree/${project.scm.tag}?ref_type=tags
+```
+
 
 == Examples
