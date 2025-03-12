@@ -51,7 +51,7 @@ To be fair, the Wrapper actually has some dependencies of its own:
 but these requirements are typically easy to fulfill for library projects. By contrast, for app projects, you might 
 be using some buildpack or what not to build a docker image. In such environment the `wget` and
 `unzip` may not be available, so for these type of projects use of the Maven Wrapper might be obstructed. 
-In such situation you might want to investigate using the wrapper in the mode with a checked
+In such situation you might want to investigate using the wrapper in the mode with a checked-in
 binary JAR as this mode does not require any external tools.
 
 
