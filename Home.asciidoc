@@ -45,6 +45,7 @@ Using the Linux `time` command I get 80 milliseconds used for the download of Ma
 milliseconds used for unpacking it. In other words: negligible. Don't worry about it.
 
 To be fair, the Wrapper actually has some dependencies of its own: 
+
 * `wget` (alternatively `curl`) must be available in the PATH.
 * `unzip` must be available in the PATH.
 
