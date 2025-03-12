@@ -38,6 +38,11 @@ Note, that for multi-module projects which use the _Maven CI Friendly Versioning
 the https://www.mojohaus.org/flatten-maven-plugin/[Flatten Maven Plugin] too. Don't worry about this. 
 It works well. And it will not be necessary in Maven 4.
 
+With this change the process to release a new version of your library is now intuitive ("Just press the 'Release' button").
+However, as a best practice the project should still state in its README how to perform releases.
+Check out the <<examples>>
+
+
 == Recommendation 2: Use the Maven Wrapper
 
 
