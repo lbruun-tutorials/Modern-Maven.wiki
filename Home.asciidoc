@@ -94,13 +94,15 @@ javadocs too.
 
 == Recommendation 5: Add artifact traceability
 
-Have you ever been tasked with looking at a Java project made not by you and then 
-wondered where a particular dependency comes from?  Now, if the 
-### Artifact traceability
+Have you ever been tasked with looking at a Java project not made by you and then 
+wondered where a particular dependency comes from?  This is where traceability comes into play.
 
-Ever wondered where a dependency comes from? What project has produced this? 
-Sometimes, in a large organization, it can be really difficult to track down which project has produced say
-`com.acme.utils:fancy:1.9.2`. Therefore, your POM must have URLs that can lead back to 
+Now, of course the project which has produced the dependency has been following my recommendation
+to always publish sources. That will get you some of the way. At least you can see the sources
+which has produced the dependency. Great! But what if you want to change something in that project. Will
+you be able to find it? Trust me, in a large organization it can be really difficult to
+track down where the project which has produced say
+`com.acme.utils:fancy:1.9.2` is hosted. Therefore, your POM must have URLs that can lead back to 
 where the project is hosted. This is best practice regardless if you are publishing to Central (where it is 
 mandatory) or publishing in-house. 
 
