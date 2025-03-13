@@ -109,7 +109,7 @@ mandatory) or publishing in-house.
 But wait. Project's sometime move. In particular on in-house GitLab, Bitbucket, etc, I've seen this a lot. But 
 it happens on public GitHub projects too.
 When this happens there are a lot of places where it needs to be changed.
-This repository promotes the idea that this information should be supplied by your CI system 
+The examples presented here promotes the idea that this information should be supplied by your CI system 
 instead of being static text in your POM.
 
 All in all we have:
@@ -131,8 +131,7 @@ The scm url above applies to GitHub, not necessarily your CI platform. Change ac
 ${ci.project.url}/-/tree/${project.scm.tag}?ref_type=tags
 ```
 
-TIP: fsfd asdfwes rfower
-asdf saf.
+TIP: 
 
 
 == Examples
