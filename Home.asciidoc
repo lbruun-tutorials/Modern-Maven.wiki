@@ -71,6 +71,8 @@ Check out the <<examples>>.
 
 TIP:  When to _not_ use this feature?
 
+{nbsp} +
+{nbsp} +
 == Recommendation 2: Use the Maven Wrapper
 
 
@@ -93,8 +95,9 @@ be using some buildpack or what not to build a docker image. In such environment
 In such situation you might want to investigate using the wrapper in the mode with a checked-in
 binary JAR as this mode does not require any external tools.
 
+{nbsp} +
+{nbsp} +
 == Recommendation 3: Use BouncyCastle option for signing, not the GnuPG 
-
 
 If you want to publish into Maven Central then the artifacts must be signed.
 Back in the days you would need to rely on the build host having the https://www.gnupg.org/[GnuPG] binary
@@ -106,6 +109,8 @@ Nowadays, the https://maven.apache.org/plugins/maven-gpg-plugin/[Maven PGP Plugi
 Bouncy Castle as an alternative. This is pure java and is bundled with the plugin. Much more stable
 and much more reliable. Use it!
 
+{nbsp} +
+{nbsp} +
 == Recommendation 4: Always add source and javadocs
 
 When you publish your library to a remote Maven Repository Server then be sure always to add
@@ -120,6 +125,8 @@ out until you are in an actual release cycle. In DevOps world the mantra often h
 javadocs too.
 
 
+{nbsp} +
+{nbsp} +
 == Recommendation 5: Add artifact traceability
 
 Have you ever been tasked with looking at a Java project not made by you and then 
@@ -165,6 +172,8 @@ ${ci.project.url}/-/tree/${project.scm.tag}?ref_type=tags
 TIP: 
 
 
+{nbsp} +
+{nbsp} +
 == Recommendation 6: Add a BOM
 
 if your library is really a _suite_ of libraries which can be used together
@@ -194,6 +203,8 @@ Note, that specifically for a BOM project, the Flatten Plugin need some extra at
       </plugin>
 ```
 
+{nbsp} +
+{nbsp} +
 == Recommendation 7: Get rid of the `<distributionManagement>` section
 
 There is no longer a need for a `<distributionManagement>` section in the POM. Not having it promotes the idea that
@@ -218,6 +229,8 @@ that is where you'll find documentation about its alternatives.
 
 
 
+{nbsp} +
+{nbsp} +
 == Nice-to-have: enforce line endings
 
 Add a `.gitattributes` file to your repo's root folder to enforce line endings in the source files.
@@ -255,10 +268,14 @@ The file might look like this:
 *.jar             binary
 ```
 
+{nbsp} +
+{nbsp} +
 == Other: try to avoid 3rd party GitHub Actions
 
 Using someone else's GitHub Action always poses a security risk. Do you trust what it does? Do you trust the organization that made it?
 
 For this reason, if at all possible, you should stick with the GitHub Actions from GitHub itself. These are the actions found at `https://github.com/actions/`.
 
+{nbsp} +
+{nbsp} +
 == Examples
