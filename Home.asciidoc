@@ -231,6 +231,10 @@ The file might look like this:
 *.jar             binary
 ```
 
+== Other: try to avoid 3rd party GitHub Actions
 
+Using someone else's GitHub Action always poses a security risk. Do you trust what it does? Do you trust the organization that made it?
+
+For this reason, if at all possible, you should stick the GitHub Actions from GitHub itself. These are the actions found at `https://github.com/actions/...`.
 
 == Examples
