@@ -50,7 +50,7 @@ Configure your POM as follows:
 ```
 
 When executing in the CI platform the values for `revision`, `sha1` and `changelist` will then be provided by
-by the CI system. However, when executing locally - where such values are not supplied - the version string will
+the CI system. However, when executing locally - where such values are not supplied - the version string will
 be `LATEST-SNAPSHOT`.
 
 In the <<examples>> projects presented here we are executing `mvn deploy` if someone pressed the "Release" button. For anything else, simple
