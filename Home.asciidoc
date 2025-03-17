@@ -194,6 +194,25 @@ Note, that specifically for a BOM project, the Flatten Plugin need some extra at
       </plugin>
 ```
 
+== Recommendation 7: Get rid of the `<distributionManagement>` section
+
+There is no longer a need for a `<distributionManagement>` section in the POM. Not having it promotes the idea that
+publication of artifacts should never be done from developer's workstation.
+
+Instead, relevant values can be provided on the command line in the CI pipeline, like this:
+
+
+```bash
+./mvnw \
+    -DdeployAtEnd=true \
+    -DaltReleaseDeploymentRepository=acme-inhouse-maven::https://maven.acme.internal/repository/releases/ \
+    -DaltSnapshotDeploymentRepository=acme-inhouse-maven::https://maven.acme.internal/repository/snapshots/ \
+    deploy
+```
+
+
+
+
 == Nice-to-have: enforce line endings
 
 Add a `.gitattributes` file to your repo's root folder to enforce line endings in the source files.
