@@ -12,7 +12,7 @@ endif::[]
 
 
 This guide serves as an opinionated best practice for how a library project 
-should use Maven. It has lots of examples which can be used as template for projects.
+should use Maven. It has lots of examples which can be used as a template for projects.
 
 {nbsp} +
 {nbsp} +
