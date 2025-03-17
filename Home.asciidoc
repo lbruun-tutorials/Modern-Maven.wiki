@@ -165,4 +165,33 @@ ${ci.project.url}/-/tree/${project.scm.tag}?ref_type=tags
 TIP: 
 
 
+== Recommendation 6: Add a BOM
+
+if your library is really a _suite_ of libraries which can be used together
+(examples of library suites: Hibernate, Jackson, etc) then you should definitely make
+sure to publish a BOM (Bill of Material) too. This makes it a lot easier for the consumers
+of your library suite.
+
+In the <<examples>> you can see how to do this. A BOM project is really 
+just a Maven project with `<packaging>pom</packaging>` and with a `<dependencyManagement>` section which
+lists the individual libraries of your suite.
+
+Note, that specifically for a BOM project, the Flatten Plugin need some extra attention:
+
+```xml
+      <!-- Specifically for BOMs:
+           augment Flatten Plugin's config to make sure the 'dependencyManagement' section
+           is correctly constructed in the flattened POM                                -->
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>flatten-maven-plugin</artifactId>
+        <configuration>
+          <updatePomFile>true</updatePomFile>
+          <pomElements>
+            <dependencyManagement>expand</dependencyManagement>
+          </pomElements>
+        </configuration>
+      </plugin>
+```
+
 == Examples
