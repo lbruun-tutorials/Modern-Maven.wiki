@@ -24,15 +24,39 @@ toc::[]
 
 ## Recommendation 1: Use Maven CI Friendly versioning
 
-Using the https://maven.apache.org/guides/mini/guide-maven-ci-friendly.html[feature] introduced with Maven 3.5
+Using the https://maven.apache.org/guides/mini/guide-maven-ci-friendly.html[Maven CI Friendly versioning feature] introduced with Maven 3.5
 makes your release process soooo much simpler _and_ faster. No more https://maven.apache.org/maven-release/maven-release-plugin/index.html[Release Plugin],
 no more https://www.mojohaus.org/versions/versions-maven-plugin/index.html[Versions Plugin].
 
 Instead, just use your CI platform's _Release_ feature. 
 
+Configure your POM as follows:
+
+```xml
+<project....>
+
+  <version>${revision}${sha1}${changelist}</version> <!-- never change this -->
+
+  <properties>
+
+    <!-- Some sensible defaults for local development.
+         These values are only used when executing Maven locally. -->
+    <revision/>
+    <changelist>LATEST-SNAPSHOT</changelist>
+    <sha1/>
+  </properties>
+
+</project>
+```
+
+When executing in the CI platform the values for `revision`, `sha1` and `changelist` will then be provided by
+by the CI system. However, when executing locally - where such values are not supplied - the version string will
+be `LATEST-SNAPSHOT`.
+
 In the <<examples>> projects presented here we are executing `mvn deploy` if someone pressed the "Release" button. For anything else, simple
 commits, PRs, etc, we execute `mvn verify`.  Figuring out to do `verify` or `deploy` is handled by a script,
-`maven-execution.sh`. The script does a bit more than that which 
+`maven-execution.sh`. The script is also responsible for supplying the values for the version string.
+The script does a bit more than that which 
 is basically just some extra bells and whistles like supporting non-production releases (aka snapshot releases). 
 Steal the ideas and customize to your heart's desire. It can be made more simple than what is in this
 example script.
