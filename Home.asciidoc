@@ -194,4 +194,16 @@ Note, that specifically for a BOM project, the Flatten Plugin need some extra at
       </plugin>
 ```
 
+== Nice-to-have: enforce line endings
+
+Add a `.gitattributes` file to your repo's root folder to enforce line endings in the source files.
+
+It prevents files with the "wrong" line ending to get into the repo _regardless_ of the settings of the 
+developer's workstation. This is in particular important for projects where many people collaborate.
+Nowadays, even for Windows developers, there is no problem in promoting the rule that all text-based files
+should be using Unix-style line endings (`LF`). The only exception is scripts meant to be executed on Windows, 
+like `.cmd` or `.bat` files. These should use Windows-style line endings (`CRLF`).
+
+
+
 == Examples
