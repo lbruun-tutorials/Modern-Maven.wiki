@@ -28,8 +28,8 @@ Maven forces us to have the file at all.
 ### GitHub's `setup-java` Action
 
 Luckily, GitHub's own [setup-java action](https://github.com/actions/setup-java) can create such a dummy settings.xml file 
-for us. You can see how to do that [here](.github/workflows/ci.yaml). Note, that this GA also has features for
-dealing with GnuPG secrets but such feature is no longer relevant now that we are using Bouncy Castle instead.
+for us. For example, generating the above `settings.xml` file (as well as specifying which JDK the pipeline should use)
+can be done like this:
 
 ```yaml
       - name: Set up Java and Maven settings
@@ -41,3 +41,7 @@ dealing with GnuPG secrets but such feature is no longer relevant now that we ar
           server-username: 'COMPANY_MAVEN_REPO_USERNAME'  # env variable name for username in <server> section of generated settings.xml
           server-password: 'COMPANY_MAVEN_REPO_PASSWORD'  # env variable name for password in <server> section of generated settings.xml
 ```
+
+
+TIP: Note, that this GitHub Action also has features for
+dealing with GnuPG secrets but such feature is no longer relevant now that we are using Bouncy Castle instead.
