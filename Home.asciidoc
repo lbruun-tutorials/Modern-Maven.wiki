@@ -134,9 +134,9 @@ track down where the project which has produced say
 where the project is hosted. This is best practice regardless if you are publishing to Central (where it is 
 mandatory) or publishing in-house. 
 
-But wait. Project's sometime move. In particular on in-house GitLab, Bitbucket, etc, I've seen this a lot. But 
-it happens on public GitHub projects too.
-When this happens there are a lot of places where it needs to be changed.
+But wait. Project's sometimes move so that their URL change. In particular on in-house GitLab, Bitbucket, etc, I've seen this a lot. 
+But it happens on public GitHub projects too.
+When this happens there are a lot of places where the URL needs to be changed.
 The examples presented here promotes the idea that this information should be supplied by your CI system 
 instead of being static text in your POM.
 
@@ -144,8 +144,11 @@ All in all we have:
 ```xml
 <properties>
   ...
-  <ci.scm.tag>HEAD</ci.scm.tag> <!-- placeholder: set dynamically by the CI system -->
+  <ci.project.url>https://UNKNOWN.ORG</ci.project.url> <!-- placeholder: set dynamically by the CI system -->
+  <ci.scm.tag>HEAD</ci.scm.tag>                        <!-- placeholder: set dynamically by the CI system -->
 </properties>
+
+<url>${ci.project.url}</url>
 
 <scm>
     <tag>${ci.scm.tag}</tag>
