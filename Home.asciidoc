@@ -225,8 +225,8 @@ The file might look like this:
 
 # Define some file types explicitly as being binary.
 #
-# (note: it is quite rare that checking in such files to a Git repository is justified,
-#  however for example using the Maven Wrapper with a binary JAR is one such exception)
+# (Note: it is quite rare that checking in such files to a Git repository is justified.
+#  However, for example using the Maven Wrapper with a binary JAR, is one such exception)
 #
 *.jar             binary
 ```
