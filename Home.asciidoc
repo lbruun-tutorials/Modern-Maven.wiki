@@ -73,8 +73,8 @@ TIP:  When to _not_ use this feature?
 
 {nbsp} +
 {nbsp} +
-== Recommendation 2: Use the Maven Wrapper
 
+== Recommendation 2: Use the Maven Wrapper
 
 There is really no reason _not_ to use the https://maven.apache.org/wrapper/[Maven Wrapper] these days.. at least
 for library projects. It makes you independent of the Maven version supplied by your build host. 
@@ -97,6 +97,7 @@ binary JAR as this mode does not require any external tools.
 
 {nbsp} +
 {nbsp} +
+
 == Recommendation 3: Use BouncyCastle option for signing, not the GnuPG 
 
 If you want to publish into Maven Central then the artifacts must be signed.
@@ -111,6 +112,7 @@ and much more reliable. Use it!
 
 {nbsp} +
 {nbsp} +
+
 == Recommendation 4: Always add source and javadocs
 
 When you publish your library to a remote Maven Repository Server then be sure always to add
@@ -127,6 +129,7 @@ javadocs too.
 
 {nbsp} +
 {nbsp} +
+
 == Recommendation 5: Add artifact traceability
 
 Have you ever been tasked with looking at a Java project not made by you and then 
@@ -174,6 +177,7 @@ TIP:
 
 {nbsp} +
 {nbsp} +
+
 == Recommendation 6: Add a BOM
 
 if your library is really a _suite_ of libraries which can be used together
@@ -205,6 +209,7 @@ Note, that specifically for a BOM project, the Flatten Plugin need some extra at
 
 {nbsp} +
 {nbsp} +
+
 == Recommendation 7: Get rid of the `<distributionManagement>` section
 
 There is no longer a need for a `<distributionManagement>` section in the POM. Not having it promotes the idea that
@@ -231,6 +236,7 @@ that is where you'll find documentation about its alternatives.
 
 {nbsp} +
 {nbsp} +
+
 == Nice-to-have: enforce line endings
 
 Add a `.gitattributes` file to your repo's root folder to enforce line endings in the source files.
@@ -270,6 +276,7 @@ The file might look like this:
 
 {nbsp} +
 {nbsp} +
+
 == Other: try to avoid 3rd party GitHub Actions
 
 Using someone else's GitHub Action always poses a security risk. Do you trust what it does? Do you trust the organization that made it?
@@ -278,4 +285,5 @@ For this reason, if at all possible, you should stick with the GitHub Actions fr
 
 {nbsp} +
 {nbsp} +
+
 == Examples
