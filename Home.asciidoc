@@ -19,6 +19,9 @@ should use Maven. It has lots of examples which can be used as template for proj
 
 toc::[]
 
+{nbsp} +
+{nbsp} +
+
 ## Recommendation 1: Use Maven CI Friendly versioning
 
 Using the https://maven.apache.org/guides/mini/guide-maven-ci-friendly.html[feature] introduced with Maven 3.5
