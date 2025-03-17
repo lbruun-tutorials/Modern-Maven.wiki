@@ -69,6 +69,7 @@ With this change the process to release a new version of your library is now int
 However, as a best practice the project should still state explain its README how to perform releases.
 Check out the <<examples>>. 
 
+TIP:  When to _not_ use this feature?
 
 == Recommendation 2: Use the Maven Wrapper
 
