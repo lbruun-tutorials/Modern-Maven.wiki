@@ -204,6 +204,33 @@ Nowadays, even for Windows developers, there is no problem in promoting the rule
 should be using Unix-style line endings (`LF`). The only exception is scripts meant to be executed on Windows, 
 like `.cmd` or `.bat` files. These should use Windows-style line endings (`CRLF`).
 
+The file might look like this:
+
+```text
+# Define some file types explicitly as being text
+# (with a specific line ending)
+
+*.java            text eol=lf
+*.md              text eol=lf
+*.properties      text eol=lf
+*.sh              text eol=lf
+*.txt             text eol=lf
+*.xml             text eol=lf
+.gitattributes    text eol=lf
+.gitignore        text eol=lf
+/mvnw             text eol=lf
+/mvnw.cmd         text eol=crlf
+
+
+
+# Define some file types explicitly as being binary.
+#
+# (note: it is quite rare that checking in such files to a Git repository is justified,
+#  however for example using the Maven Wrapper with a binary JAR is one such exception)
+#
+*.jar             binary
+```
+
 
 
 == Examples
