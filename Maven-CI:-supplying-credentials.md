@@ -24,6 +24,9 @@ to disk. Unfortunately, sometimes a `settings.xml` file is still required, but i
 As you can see the `settings.xml` simply become a vessel for credentials. In such case, it is sad that 
 Maven forces us to have the file at all.
 
+
+### GitHub's `setup-java` Action
+
 Luckily, GitHub's own [setup-java action](https://github.com/actions/setup-java) can create such a dummy settings.xml file 
 for us. You can see how to do that [here](.github/workflows/ci.yaml). Note, that this GA also has features for
 dealing with GnuPG secrets but such feature is no longer relevant now that we are using Bouncy Castle instead.
