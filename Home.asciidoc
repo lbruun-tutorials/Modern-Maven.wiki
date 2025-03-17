@@ -210,6 +210,8 @@ Instead, relevant values can be provided on the command line in the CI pipeline,
     deploy
 ```
 
+TIP: The `<distributionManagement>` section is used by the https://maven.apache.org/plugins/maven-deploy-plugin/deploy-mojo.html[Maven Deploy Plugin] so
+that is where you'll find documentation about its alternatives.
 
 
 
