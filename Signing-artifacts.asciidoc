@@ -1,6 +1,6 @@
 
 
-
+== POM configuration
 ```xml
           <plugin>
             <groupId>org.apache.maven.plugins</groupId>
