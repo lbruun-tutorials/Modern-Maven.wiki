@@ -62,22 +62,23 @@ need for the GnuPG tool.
   If using GnuPG you can simply take the output from the `gpg --export-secret-key --armor` command and paste it
   directly into GitHub UI when you configure the value for this secret (never mind it is a multi-line value).
 
-
-This guide assumes that you already have a secret key and passphrase for signing files with.
-You can find lots of information on the internet about how to create this. This may indeed involve using
-the GnuPG binaries. However, this is only necessary for _generating_ the key and passphrase. 
-In other words: Once generated you will in principle no longer need GnuPG.
-
-In this example project the following GitHub Secrets must exist:
-
-- `MAVEN_CENTRAL_GPG_SECRET_KEY`. Private key used for signing artifacts published to Maven Central. The value
-  must be in [TSK format](https://www.ietf.org/archive/id/draft-ietf-openpgp-crypto-refresh-12.html#name-transferable-secret-keys). This is a text format which begins with the text `-----BEGIN PGP PRIVATE KEY BLOCK-----`.
-  If using GnuPG you can simply take the output from the `gpg --export-secret-key --armor` command and paste it
-  directly into GitHub UI when you configure the value for this secret (never mind it is a multi-line value).
-
-- `MAVEN_CENTRAL_GPG_PASSPHRASE`. Passphrase to accompany your private key.
+- ` MAVEN_GPG_PASSPHRASE`. Passphrase to accompany your private key.
 
 
+=== GitHub workflow configuration
 
+The recommendation is to have these two values as Secrets in GitHub. You can then supply them to the Maven execution step as follows:
+
+The private key in TSK format is a multi-line value. This does not matter. Simply take the text and paste it into 
+
+```yaml
+      - name: Maven execution
+        run: .github/scripts/maven-execution.sh
+        env:
+          # The following 2 env vars are used by the Maven GPG Plugin
           MAVEN_GPG_KEY: ${{ secrets.MAVEN_CENTRAL_GPG_SECRET_KEY }}
           MAVEN_GPG_PASSPHRASE: ${{ secrets.MAVEN_CENTRAL_GPG_PASSPHRASE }}
+
+```
+
+
