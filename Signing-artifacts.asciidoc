@@ -25,7 +25,7 @@ For signing files in a CI workflow the following two pieces of information is ne
 gpg --export-secret-key --armor <key-name>
 ```
 
-- Passphrase for secret key
+- Passphrase for private key
  
 
 {nbsp} +
