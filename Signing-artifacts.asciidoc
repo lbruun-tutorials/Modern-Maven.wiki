@@ -107,7 +107,8 @@ Once you have configured the two Secrets in GitHub they can then be used like th
 
 
 WARNING: You can find many guides on the internet about how to set up a GnuPG keyring
-in GitHub (called 'importing'). Indeed there are also a lot of GitHub Actions to assist with these. 
+in GitHub, process sometimes called 'importing'. 
+Indeed there are also a lot of GitHub Actions to assist with this. 
 {nbsp} +
 {nbsp} +
 These guides and Actions are now all irrelevant now that Bouncy Castle is used instead. 
