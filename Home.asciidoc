@@ -113,6 +113,9 @@ Nowadays, the https://maven.apache.org/plugins/maven-gpg-plugin/[Maven PGP Plugi
 Bouncy Castle as an alternative. This is pure java and is bundled with the plugin. Much more stable
 and much more reliable. Use it!
 
+For more information see https://github.com/lbruun-tutorials/Modern-Maven/wiki[Signing artifacts] in
+this Wiki.
+
 {nbsp} +
 {nbsp} +
 
