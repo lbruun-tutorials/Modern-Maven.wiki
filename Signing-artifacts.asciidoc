@@ -89,7 +89,6 @@ Once you have configured the two Secrets in GitHub they can then be used like th
           # The following 2 env vars are used by the Maven GPG Plugin
           MAVEN_GPG_KEY: ${{ secrets.MAVEN_CENTRAL_GPG_SECRET_KEY }}
           MAVEN_GPG_PASSPHRASE: ${{ secrets.MAVEN_CENTRAL_GPG_PASSPHRASE }}
-
 ```
 
 
