@@ -232,7 +232,7 @@ Instead, relevant values can be provided on the command line in the CI pipeline,
     deploy
 ```
 
-Check out https://github.com/lbruun-tutorials/Modern-Maven/wiki/Maven-CI:-supplying-credentials[Maven CI: supplying credentials]
+Check out https://github.com/lbruun-tutorials/Modern-Maven/wiki/Supplying-credentials[Supplying Credentials]
 for how to supply the credentials for uploading to the remote repository.
 
 TIP: The `<distributionManagement>` section is used by the https://maven.apache.org/plugins/maven-deploy-plugin/deploy-mojo.html[Maven Deploy Plugin] so
