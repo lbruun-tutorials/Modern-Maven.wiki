@@ -2,9 +2,15 @@
 When publishing on Maven Central it is a https://central.sonatype.org/publish/requirements/gpg/[requirement] that a signature file exists for each uploaded
 file (except for checksum files which would not make sense). The signature file must be an 
 https://www.rfc-editor.org/rfc/rfc9580.htm[OpenPGP signature file] in ASCII Armor format (`.asc`) and contain 
-an OpenPGP signature. 
+an OpenPGP signature.
 
-== POM configuration
+From a CI pipeline perspective the task is to generate these `.asc` files given a public key to sign them with.
+It is outside the scope of this guide how the public key (and the passphrase which protects it) is generated.
+ 
+
+== Producing signature files
+
+=== POM configuration
 ```xml
           <plugin>
             <groupId>org.apache.maven.plugins</groupId>
