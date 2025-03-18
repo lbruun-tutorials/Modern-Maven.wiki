@@ -1,4 +1,7 @@
 
+When publishing on Maven Central it is a requirement that a signature file exists for each uploaded
+file (except for checksum files which would not make sense). The file must be an 
+https://www.rfc-editor.org/rfc/rfc9580.htm[OpenPGP signature file]
 
 == POM configuration
 ```xml
