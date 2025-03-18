@@ -10,6 +10,12 @@ It is outside the scope of this guide how the public key (and the passphrase whi
 
 == Producing signature files
 
+The https://maven.apache.org/plugins/maven-gpg-plugin/[Maven PGP Plugin] is by far the easiest solution for 
+producing the signature files. Since version 3.2 of the plugin it supports the use of Bouncy Castle for producing
+the signature. Earlier, the plugin would rely on using an external binary, gpg, that was expected the available on the PATH.
+Luckily this is no longer the case.
+
+
 === POM configuration
 ```xml
           <plugin>
