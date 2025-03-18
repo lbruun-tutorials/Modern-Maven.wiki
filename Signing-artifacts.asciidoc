@@ -1,3 +1,13 @@
+:toc:
+:toclevels: 3
+:toc-placement!:
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
 
 When publishing on Maven Central it is a https://central.sonatype.org/publish/requirements/gpg/[requirement] that a signature file exists for each uploaded
 file (except for checksum files which would not make sense). The signature file must be an 
@@ -14,6 +24,8 @@ The https://maven.apache.org/plugins/maven-gpg-plugin/[Maven PGP Plugin] is by f
 producing the signature files. Since version 3.2 of the plugin it supports the use of Bouncy Castle for producing
 the signature. Earlier, the plugin would rely on using an external binary, gpg, that was expected the available on the PATH.
 Luckily this is no longer the case.
+
+TIP: While this guide advocates _not_ to use GnuPG
 
 
 === POM configuration
