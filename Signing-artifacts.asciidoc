@@ -17,6 +17,15 @@ an OpenPGP signature.
 From a CI pipeline perspective the task is to generate these `.asc` files given a key to sign them with.
 It is outside the scope of this guide how the key (and the passphrase which protects it) is generated. Sonatype has a 
 https://central.sonatype.org/publish/requirements/gpg/#using-build-tools-for-signing[decent guide] for this purpose.
+For signing files in a CI workflow the following two pieces of information is needed:
+
+- Private key in https://www.ietf.org/archive/id/draft-ietf-openpgp-crypto-refresh-12.html#name-transferable-secret-keys[TSK format]. This is a text format which begins with the text `-----BEGIN PGP PRIVATE KEY BLOCK-----`. If using GnuPG you can export your secret key in TSK format using the command below:
+
+```text
+gpg --export-secret-key --armor <key-name>
+```
+
+- Passphrase for secret key
  
 
 {nbsp} +
