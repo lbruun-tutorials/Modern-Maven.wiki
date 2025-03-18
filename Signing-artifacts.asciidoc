@@ -67,12 +67,15 @@ need for the GnuPG tool.
 
 === GitHub workflow configuration
 
-The recommendation is to have these two values as Secrets in GitHub.
+The recommendation is to have the PGP secret key and passphrase as Secrets in GitHub.
 
 The private key in TSK format is a multi-line value. This does not matter. Simply take the text and paste it into the GitHub UI like this:
 
 
 image::https://github.com/user-attachments/assets/daca7b55-1bdc-4235-81ae-e41d5429c206[]
+
+
+Once you have configured the two Secrets in GitHub they can then be used like this in a GitHub workflow
 
 
 ```yaml
@@ -84,5 +87,6 @@ image::https://github.com/user-attachments/assets/daca7b55-1bdc-4235-81ae-e41d54
           MAVEN_GPG_PASSPHRASE: ${{ secrets.MAVEN_CENTRAL_GPG_PASSPHRASE }}
 
 ```
+
 
 
