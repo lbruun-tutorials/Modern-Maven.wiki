@@ -14,7 +14,7 @@ file (except for checksum files which would not make sense). The signature file 
 https://www.rfc-editor.org/rfc/rfc9580.htm[OpenPGP signature file] in ASCII Armor format (`.asc`) and contain 
 an OpenPGP signature.
 
-From a CI pipeline perspective the task is to generate these `.asc` files given a public key to sign them with.
+From a CI pipeline perspective the task is to generate these `.asc` files given a key to sign them with.
 It is outside the scope of this guide how the public key (and the passphrase which protects it) is generated.
  
 
@@ -25,7 +25,11 @@ producing the signature files. Since version 3.2 of the plugin it supports the u
 the signature. Earlier, the plugin would rely on using an external binary, gpg, that was expected the available on the PATH.
 Luckily this is no longer the case.
 
-TIP: While this guide advocates _not_ to use GnuPG
+TIP: While this guide advocates _not_ to use GnuPG that is only true for the production of signatures. For the generation
+of the key pair the GnuPG is a very good choice. But note that this is a one-time task. Once you have generated keys
+and passphrase and stored them in a secret vault (for example as a Secret in GitHub) there is no longer any
+need for the GnuPG tool.
+
 
 
 === POM configuration
