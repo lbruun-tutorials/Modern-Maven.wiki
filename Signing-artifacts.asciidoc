@@ -26,7 +26,7 @@ It is outside the scope of this guide how the public key (and the passphrase whi
 
 The https://maven.apache.org/plugins/maven-gpg-plugin/[Maven PGP Plugin] is by far the easiest solution for 
 producing the signature files. Since version 3.2 of the plugin it supports the use of Bouncy Castle for producing
-the signature. Earlier, the plugin would rely on using an external binary, gpg, that was expected the available on the PATH.
+the signature. Earlier, the plugin would rely on using an external binary, gpg, that was expected to be available on the PATH.
 Luckily this is no longer the case.
 
 TIP: While this guide advocates _not_ to use GnuPG that is only true for the production of signatures. For the generation
