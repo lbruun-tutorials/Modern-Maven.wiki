@@ -65,6 +65,8 @@ need for the GnuPG tool.
 - `MAVEN_GPG_PASSPHRASE`. Passphrase to accompany your private key.
 
 
+{nbsp} +
+
 === GitHub workflow configuration
 
 The recommendation is to have the PGP secret key and passphrase as Secrets in GitHub.
