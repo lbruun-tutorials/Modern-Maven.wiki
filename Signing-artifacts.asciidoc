@@ -72,7 +72,7 @@ The recommendation is to have these two values as Secrets in GitHub.
 The private key in TSK format is a multi-line value. This does not matter. Simply take the text and paste it into the GitHub UI like this:
 
 
-image::https://github.com/user-attachments/assets/daca7b55-1bdc-4235-81ae-e41d5429c206
+image::https://github.com/user-attachments/assets/daca7b55-1bdc-4235-81ae-e41d5429c206[]
 
 
 ```yaml
