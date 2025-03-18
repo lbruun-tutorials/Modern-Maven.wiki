@@ -102,6 +102,11 @@ Once you have configured the two Secrets in GitHub they can then be used like th
           MAVEN_GPG_PASSPHRASE: ${{ secrets.MAVEN_CENTRAL_GPG_PASSPHRASE }}
 ```
 
+{nbsp} +
+{nbsp} +
 
-WARNING: frwe
+
+WARNING: You can find many guides on the internet about how to set up a GnuPG keyring
+in GitHub (called 'importing'). Indeed there are also a lot of GitHub Actions to assist with these. These are
+all irrelevant now that Bouncy Castle is used instead. 
 
