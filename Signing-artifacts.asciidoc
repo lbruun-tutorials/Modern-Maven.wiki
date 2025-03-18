@@ -71,11 +71,9 @@ need for the GnuPG tool.
 The following two environment variables are expected by the plugin:
 
 - `MAVEN_GPG_KEY`. Private key used for signing files. The value
-  must be in https://www.ietf.org/archive/id/draft-ietf-openpgp-crypto-refresh-12.html#name-transferable-secret-keys[TSK format]. This is a text format which begins with the text `-----BEGIN PGP PRIVATE KEY BLOCK-----`.
-  If already have your key in a GnuPG keyring  you can simply take the output from the `gpg --export-secret-key --armor` command and paste it
-  directly into GitHub UI when you configure the value for this secret (never mind it is a multi-line value).
+  must be in https://www.ietf.org/archive/id/draft-ietf-openpgp-crypto-refresh-12.html#name-transferable-secret-keys[TSK format].
 
-- `MAVEN_GPG_PASSPHRASE`. Passphrase to accompany your private key.
+- `MAVEN_GPG_PASSPHRASE`. Passphrase to accompany the private key.
 
 
 {nbsp} +
