@@ -105,7 +105,7 @@ Once you have configured the two Secrets in GitHub they can then be used like th
 
 
 WARNING: You can find many guides on the internet about how to set up a GnuPG keyring
-in GitHub, process sometimes called 'importing'. 
+in GitHub - a process sometimes called 'importing'. 
 Indeed there are also a lot of GitHub Actions to assist with this. 
 {nbsp} +
 {nbsp} +
