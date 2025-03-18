@@ -34,7 +34,7 @@ of the key pair the GnuPG is a very good choice. But note that this is a one-tim
 and passphrase and stored them in a secret vault (for example as a Secret in GitHub) there is no longer any
 need for the GnuPG tool.
 
-
+{nbsp} +
 
 === POM configuration
 ```xml
