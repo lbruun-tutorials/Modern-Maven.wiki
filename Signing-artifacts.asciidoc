@@ -15,7 +15,7 @@ https://www.rfc-editor.org/rfc/rfc9580.htm[OpenPGP signature file] in ASCII Armo
 an OpenPGP signature.
 
 From a CI pipeline perspective the task is to generate these `.asc` files given a key to sign them with.
-It is outside the scope of this guide how the public key (and the passphrase which protects it) is generated.
+It is outside the scope of this guide how the key (and the passphrase which protects it) is generated.
  
 
 {nbsp} +
