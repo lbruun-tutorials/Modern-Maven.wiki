@@ -18,6 +18,10 @@ From a CI pipeline perspective the task is to generate these `.asc` files given 
 It is outside the scope of this guide how the public key (and the passphrase which protects it) is generated.
  
 
+{nbsp} +
+{nbsp} +
+
+
 == Producing signature files
 
 The https://maven.apache.org/plugins/maven-gpg-plugin/[Maven PGP Plugin] is by far the easiest solution for 
