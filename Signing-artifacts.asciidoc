@@ -21,7 +21,8 @@ For signing files in a CI workflow the following two pieces of information is ne
 
 - Private key in https://www.ietf.org/archive/id/draft-ietf-openpgp-crypto-refresh-12.html#name-transferable-secret-keys[TSK format]. This is a text format which begins with the text `-----BEGIN PGP PRIVATE KEY BLOCK-----`. If using GnuPG you can export your secret key in TSK format using the command below:
 
-```text
+```bash
+# Output will go to stdout. You can copy-paste the output directly into GitHub UI
 gpg --export-secret-key --armor <key-name>
 ```
 
