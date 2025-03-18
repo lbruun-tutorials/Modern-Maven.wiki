@@ -1,7 +1,7 @@
 
 When publishing on Maven Central it is a https://central.sonatype.org/publish/requirements/gpg/[requirement] that a signature file exists for each uploaded
 file (except for checksum files which would not make sense). The signature file must be an 
-https://www.rfc-editor.org/rfc/rfc9580.htm[OpenPGP signature file] in ASCII Armor format and contain 
+https://www.rfc-editor.org/rfc/rfc9580.htm[OpenPGP signature file] in ASCII Armor format (`.asc`) and contain 
 an OpenPGP signature. 
 
 == POM configuration
