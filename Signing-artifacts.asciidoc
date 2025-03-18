@@ -62,7 +62,7 @@ need for the GnuPG tool.
   If using GnuPG you can simply take the output from the `gpg --export-secret-key --armor` command and paste it
   directly into GitHub UI when you configure the value for this secret (never mind it is a multi-line value).
 
-- ` MAVEN_GPG_PASSPHRASE`. Passphrase to accompany your private key.
+- `MAVEN_GPG_PASSPHRASE`. Passphrase to accompany your private key.
 
 
 === GitHub workflow configuration
