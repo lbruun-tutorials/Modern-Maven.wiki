@@ -59,7 +59,10 @@ commits, PRs, etc, we execute `mvn verify`.  Figuring out to do `verify` or `dep
 The script does a bit more than that which 
 is basically just some extra bells and whistles like supporting non-production releases (aka snapshot releases). 
 Steal the ideas and customize to your heart's desire. It can be made more simple than what is in this
-example script.
+example script. 
+
+TIP: Centralizing the `maven-execution.sh` script in your organization may be a good idea. However, beware
+that repos may have individual needs. 
 
 Note, that for multi-module projects which use the _Maven CI Friendly Versioning_ feature you must use
 the https://www.mojohaus.org/flatten-maven-plugin/[Flatten Maven Plugin] too. Don't worry about this. 
