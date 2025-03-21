@@ -26,7 +26,7 @@ toc::[]
 
 ## Recommendation 1: Use Maven phases correctly
 
-Maven's https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html#Default_Lifecycle(phases) are ordered and incremental. For example if you execute `mvn package` then all phases before `package` will be executed too.
+Maven's https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html#Default_Lifecycle[phases] are ordered and incremental. For example if you execute `mvn package` then all phases before `package` will be executed too.
 
 Secondly, with some exceptions, Maven does not have any memory of past executions. This means the following
 is a waste of time:
@@ -52,7 +52,7 @@ jobs:
 This is because the invocation of `mvn deploy` will implicitly also do a `mvn package`. In other words: `mvn package` is executed twice.
 
 You can find quite a few places on the internet where this misunderstanding prevails. The example above
-is from GitHub's official https://github.com/actions/starter-workflows/blob/main/ci/maven-publish.yml(starter workflow for Maven).
+is from GitHub's official https://github.com/actions/starter-workflows/blob/main/ci/maven-publish.yml[starter workflow for Maven].
 
 
 
