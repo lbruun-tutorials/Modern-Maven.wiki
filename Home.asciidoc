@@ -266,6 +266,21 @@ TIP: The `<distributionManagement>` section is used by the https://maven.apache.
 that is where you'll find documentation about its alternatives.
 
 
+{nbsp} +
+{nbsp} +
+
+== Recommendation 9: Keep your javadocs in releasable state
+
+In modern trunk-based development the mantra is that the `main` branch should always be kept in a releasable state.
+This applies to your javadocs too. You should _not_ wait until an actual release event occurs to build your javadoc.
+This is a very late stage to learn that you have an error. Instead, the javadocs should be build at a very minimum
+for every change to the `main` branch. In the <<examples>> the javadocs are build for every execution in CI platform, 
+but not when developer invokes Maven locally. This is a good compromise.
+
+WARNING: The official Sonatype https://central.sonatype.org/publish/publish-maven/#using-a-profile[guide] advocates
+that javadoc generation only happen on "release" event. This recommendation has existed for years and has been copied
+over and over in multiple blogs. We disagree.
+
 
 {nbsp} +
 {nbsp} +
