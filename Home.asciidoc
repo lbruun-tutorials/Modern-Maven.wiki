@@ -279,7 +279,9 @@ but not when developer invokes Maven locally. This is a good compromise.
 
 WARNING: The official Sonatype https://central.sonatype.org/publish/publish-maven/#using-a-profile[guide] advocates
 that javadoc generation only happen on "release" event. This recommendation has existed for years and has been copied
-over and over in multiple blogs. We disagree.
+over and over in multiple blogs. 
+{nbsp} + 
+We disagree.
 
 
 {nbsp} +
