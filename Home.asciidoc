@@ -123,7 +123,7 @@ but these requirements are typically easy to fulfill for library projects. By co
 be using some buildpack or what not to build a docker image. In such environment the `wget` and
 `unzip` may not be available, so for these type of projects use of the Maven Wrapper might be obstructed. 
 In such situation you might want to investigate using the wrapper in the mode with a checked-in
-binary JAR as this mode does not require any external tools.
+binary JAR (known as `bin` mode) as this mode does not require any external tools to fetch Maven.
 
 {nbsp} +
 {nbsp} +
