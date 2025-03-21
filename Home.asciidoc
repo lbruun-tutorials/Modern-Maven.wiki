@@ -14,6 +14,8 @@ endif::[]
 This guide serves as an opinionated best practice for how a library project 
 should use Maven. It has lots of examples which can be used as a template for projects.
 
+The goal is to make your CI pipeline dead simple, yet intuitive, informative and transparent.
+
 {nbsp} +
 {nbsp} +
 
@@ -22,7 +24,7 @@ toc::[]
 {nbsp} +
 {nbsp} +
 
-## Recommendation 1: Use Maven CI Friendly versioning
+## Recommendation 2: Use Maven CI Friendly versioning
 
 Using the https://maven.apache.org/guides/mini/guide-maven-ci-friendly.html[Maven CI Friendly versioning feature] introduced with Maven 3.5
 makes your release process soooo much simpler _and_ faster. No more https://maven.apache.org/maven-release/maven-release-plugin/index.html[Release Plugin],
@@ -67,7 +69,7 @@ Check out the <<examples>>.
 {nbsp} +
 {nbsp} +
 
-== Recommendation 2: Use the Maven Wrapper
+== Recommendation 3: Use the Maven Wrapper
 
 There is really no reason _not_ to use the https://maven.apache.org/wrapper/[Maven Wrapper] these days.. at least
 for library projects. It makes you independent of the Maven version supplied by your build host. 
@@ -91,7 +93,7 @@ binary JAR as this mode does not require any external tools.
 {nbsp} +
 {nbsp} +
 
-== Recommendation 3: Use BouncyCastle option for signing, not the GnuPG 
+== Recommendation 4: Use BouncyCastle option for signing, not the GnuPG 
 
 If you want to publish into Maven Central then the artifacts must be signed.
 Back in the days you would need to rely on the build host having the https://www.gnupg.org/[GnuPG] binary
@@ -109,7 +111,7 @@ this Wiki.
 {nbsp} +
 {nbsp} +
 
-== Recommendation 4: Always add source and javadocs
+== Recommendation 5: Always add source and javadocs
 
 When you publish your library to a remote Maven Repository Server then be sure always to add
 source and javadocs too. This is required for publishing to Maven Central but it is simply
@@ -126,7 +128,7 @@ javadocs too.
 {nbsp} +
 {nbsp} +
 
-== Recommendation 5: Add artifact traceability
+== Recommendation 6: Add artifact traceability
 
 Have you ever been tasked with looking at a Java project not made by you and then 
 wondered where a particular dependency comes from?  This is where traceability comes into play.
@@ -174,7 +176,7 @@ TIP:
 {nbsp} +
 {nbsp} +
 
-== Recommendation 6: Add a BOM
+== Recommendation 7: Add a BOM
 
 if your library is really a _suite_ of libraries which can be used together
 (examples of library suites: Hibernate, Jackson, etc) then you should definitely make
@@ -206,7 +208,7 @@ Note, that specifically for a BOM project, the Flatten Plugin need some extra at
 {nbsp} +
 {nbsp} +
 
-== Recommendation 7: Get rid of the `<distributionManagement>` section
+== Recommendation 8: Get rid of the `<distributionManagement>` section
 
 There is no longer a need for a `<distributionManagement>` section in the POM. Not having it promotes the idea that
 publication of artifacts should never be done from developer's workstation.
