@@ -24,6 +24,41 @@ toc::[]
 {nbsp} +
 {nbsp} +
 
+## Recommendation 1: Use Maven phases correctly
+
+Maven's https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html#Default_Lifecycle(phases) are ordered and incremental. For example if you execute `mvn package` then all phases before `package` will be executed too.
+
+Secondly, with some exceptions, Maven does not have any memory of past executions. This means the following
+is a waste of time:
+
+```yaml
+on:
+  release:
+    types: [published]
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Build with Maven
+      run: mvn package
+
+    - name: Publish to external Maven Repository
+      run: mvn deploy
+```
+
+This is because the invocation of `mvn deploy` will implicitly also do a `mvn package`. In other words: `mvn package` is executed twice.
+
+You can find quite a few places on the internet where this misunderstanding prevails. The example above
+is from GitHub's official https://github.com/actions/starter-workflows/blob/main/ci/maven-publish.yml(starter workflow for Maven).
+
+
+
+{nbsp} +
+{nbsp} +
+
 ## Recommendation 2: Use Maven CI Friendly versioning
 
 Using the https://maven.apache.org/guides/mini/guide-maven-ci-friendly.html[Maven CI Friendly versioning feature] introduced with Maven 3.5
