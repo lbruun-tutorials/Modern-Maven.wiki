@@ -38,7 +38,7 @@ Configure your POM as follows:
   <version>${revision}</version> <!-- never change this -->
 
   <properties>
-
+    ...
     <!-- Some sensible defaults for local development.
          These values are only used when executing Maven locally. -->
     <revision>LATEST-SNAPSHOT</revision>
