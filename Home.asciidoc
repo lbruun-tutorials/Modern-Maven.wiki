@@ -125,6 +125,11 @@ be using some buildpack or what not to build a docker image. In such environment
 In such situation you might want to investigate using the wrapper in the mode with a checked-in
 binary JAR (known as `bin` mode) as this mode does not require any external tools to fetch Maven.
 
+TIP: IDEs, such as IntelliJ IDEA, support using the Maven Wrapper. Indeed if you open a project
+which you have just cloned then IDEA will look for Maven Wrapper and use it if it finds it. However,
+if you create a project from scratch in IDEA and then later add the Wrapper then you need
+to tell IDEA explicitly that you want to use it (go to `Settings` -> `Build, Execution, Deployment` -> `Build tools` -> `Maven`)
+
 {nbsp} +
 {nbsp} +
 
