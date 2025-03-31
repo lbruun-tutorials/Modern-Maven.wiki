@@ -16,6 +16,7 @@ In your project,  create a template `library.properties`  (or whatever) file and
 
 Then, at runtime this file must be loaded from classpath so as to present the information.
 
+But this is sub-optimal:
 
 Firstly, it seems a bit tedious to load something from a file which is static. Why not have it 
 directly in the Java source code?
