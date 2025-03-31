@@ -25,7 +25,7 @@ Secondly, loading it is not straight forward. The problem we run into is that th
 embeds a `library.properties` file. Java does not have a way to directly distinguish between these.
 There is for example no way to say: "Please load `library.properties` from the classpath. If several of
 these exist then use the one which is from the same JAR as class X". It possible to overcome this with
-some clever matching on the [classpath URL](https://docs.oracle.com/javase/8/docs/api/java/lang/ClassLoader.html#getResources-java.lang.String-)
+some clever matching on the [classpath URL](https://docs.oracle.com/javase/8/docs/api/java/lang/ClassLoader.html#getResources-java.lang.String)
 but it is not easy. And not fast.
 
 ### JAR Manifest
