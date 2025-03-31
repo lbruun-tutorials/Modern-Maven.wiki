@@ -253,7 +253,9 @@ Note, that specifically for a BOM project, the Flatten Plugin need some extra at
 There is no longer a need for a `<distributionManagement>` section in the POM. Not having it promotes the idea that
 publication of artifacts should never be done from developer's workstation.
 
-Instead, relevant values can be provided on the command line in the CI pipeline, like this:
+The section is not needed by Sonatype's Maven Plugins for publishing to Maven Central. 
+As for the classic [Maven Deploy Plugin](https://maven.apache.org/plugins/maven-deploy-plugin/) 
+the relevant values can instead be provided on the command line in the CI pipeline, like this:
 
 
 ```bash
