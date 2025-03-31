@@ -29,3 +29,8 @@ but it is not easy. And not fast.
 
 ### JAR Manifest
 
+The https://docs.oracle.com/en/java/javase/21/docs/specs/jar/jar.html[JAR specification] details that a JAR can
+have any number of name-value pairs in its Manifest. This would seem like the obvious place to put library information.
+
+However, this solution suffers from the same problems as the properties file solution presented above, namely 
+that loading the Manifest from the classpath in a way that is unambiguous is really hard.
