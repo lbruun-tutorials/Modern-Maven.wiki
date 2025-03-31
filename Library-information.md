@@ -25,12 +25,12 @@ Secondly, loading it is not straight forward. The problem we run into is that th
 embeds a `library.properties` file. Java does not have a way to directly distinguish between these.
 There is for example no way to say: "Please load `library.properties` from the classpath. If several of
 these exist then use the one which is from the same JAR as class X". It possible to overcome this with
-some clever matching on the [classpath URL](https://docs.oracle.com/javase/8/docs/api/java/lang/ClassLoader.html#getResources-java.lang.String)
+some clever matching on the [classpath URL](https://docs.oracle.com/javase/8/docs/api/java/lang/ClassLoader.html#getResources-java.lang.String-)
 but it is not easy. And not fast.
 
 ### JAR Manifest
 
-The https://docs.oracle.com/en/java/javase/21/docs/specs/jar/jar.html[JAR specification] details that a JAR can
+The [JAR specification](https://docs.oracle.com/en/java/javase/21/docs/specs/jar/jar.html) details that a JAR can
 have any number of name-value pairs in its Manifest. This would seem like the obvious place to put library information.
 
 However, this solution suffers from the same problems as the properties file solution presented above, namely 
