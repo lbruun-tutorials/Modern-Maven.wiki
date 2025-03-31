@@ -255,7 +255,7 @@ There is no longer a need for a `<distributionManagement>` section in the POM. N
 publication of artifacts should never be done from developer's workstation.
 
 The section is not needed by Sonatype's Maven Plugins for publishing to Maven Central. 
-As for the classic [Maven Deploy Plugin](https://maven.apache.org/plugins/maven-deploy-plugin/) 
+As for the classic https://maven.apache.org/plugins/maven-deploy-plugin/(Maven Deploy Plugin)
 the relevant values can instead be provided on the command line in the CI pipeline, like this:
 
 
