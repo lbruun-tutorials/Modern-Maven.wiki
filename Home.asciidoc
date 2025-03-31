@@ -204,13 +204,14 @@ All in all we have:
 </scm>
 ```
 
-The scm url above applies to GitHub, not necessarily your CI platform. Change accordingly. For example, for GitLab it would be:
+The scm url construct above applies to GitHub, not necessarily your CI platform. Change accordingly. For example, for GitLab it would be:
 
 ```text
 ${ci.project.url}/-/tree/${project.scm.tag}?ref_type=tags
 ```
 
-NOTE: Nower
+NOTE: If at all possible then `<scm><url>` should be a deep link to the exact "build time" version of the source code,
+while `<url>` should be a more general URL. This is exactly what is done in the above.
 
 
 {nbsp} +
