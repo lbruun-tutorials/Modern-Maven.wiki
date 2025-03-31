@@ -210,7 +210,7 @@ The scm url above applies to GitHub, not necessarily your CI platform. Change ac
 ${ci.project.url}/-/tree/${project.scm.tag}?ref_type=tags
 ```
 
-TIP: 
+NOTE: Nower
 
 
 {nbsp} +
