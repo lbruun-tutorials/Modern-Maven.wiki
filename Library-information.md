@@ -9,7 +9,7 @@ Sometimes it may be desirable for a library to make information about itself ava
 
 Use the [Templating Maven Plugin](https://www.mojohaus.org/templating-maven-plugin/). It was designed for exactly this purpose.
 
-Create Java source code file, for example like this `LibraInfo` class:
+Create Java source code file which exposes static information, for example like this `LibraInfo` class:
 
 ```java
 package org.example.serendipity.core;
