@@ -297,6 +297,8 @@ We disagree.
 
 == Nice-to-have: enforce line endings
 
+Nothing to do with Maven, but ...
+
 Add a `.gitattributes` file to your repo's root folder to enforce line endings in the source files.
 
 It prevents files with the "wrong" line ending to get into the repo _regardless_ of the settings of the 
