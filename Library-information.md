@@ -5,6 +5,13 @@ Sometimes it may be desirable for a library to make information about itself ava
 - etc
 
 
+## Solution
+
+Use the [Templating Maven Plugin](https://www.mojohaus.org/templating-maven-plugin/). It was designed for exactly this purpose.
+
+
+
+
 ## Proposed alternative solutions
 
 
