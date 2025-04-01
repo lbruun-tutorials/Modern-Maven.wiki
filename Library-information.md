@@ -67,6 +67,9 @@ public class LibraryInfo {
      * <p>
      * Returns empty if unknown/unavailable.
      */
+    //
+    // Value is from the io.github.git-commit-id:git-commit-id-maven-plugin Maven Plugin
+    //
     public static Optional<Instant> vcsCommitTime = getInstant("${git.commit.time}"); // input string must be in RFC-3339 format
 
     /**
@@ -79,6 +82,9 @@ public class LibraryInfo {
      * <p>
      * Returns empty string if unknown/unavailable, never {@code null}.
      */
+    //
+    // Value is from the io.github.git-commit-id:git-commit-id-maven-plugin Maven Plugin
+    //
     public static String vcsCommitId = fixUnresolved("${git.commit.id}");
 
     /**
