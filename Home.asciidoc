@@ -344,6 +344,7 @@ Sometimes there is a need to expose information about the library at runtime: it
 See https://github.com/lbruun-tutorials/Modern-Maven/wiki/Library-information[Library Information] in
 this Wiki for how to do this.
 
+See the <<examples>> for actual implementations.
 
 {nbsp} +
 {nbsp} +
