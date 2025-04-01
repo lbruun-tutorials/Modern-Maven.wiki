@@ -149,7 +149,8 @@ public class LibraryInfo {
 }
 ```
 
-Place the file in `src/main/java-templates/<classpath>/LibraryInfo.java`
+
+Place the file in `src/main/java-templates/<classpath>/LibraryInfo.java`. I recommend to place the file in the package's root.
 
 Apply plugin configuration to your POM:
 
