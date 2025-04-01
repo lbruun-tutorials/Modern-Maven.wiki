@@ -163,6 +163,21 @@ Apply plugin configuration to your POM:
           </execution>
         </executions>
       </plugin>
+
+      <!-- get Git information and make it available as Maven props -->
+      <plugin>
+        <groupId>io.github.git-commit-id</groupId>
+        <artifactId>git-commit-id-maven-plugin</artifactId>
+        <executions>
+          <execution>
+            <id>get-the-git-infos</id>
+            <goals>
+              <goal>revision</goal>
+            </goals>
+            <phase>initialize</phase>
+          </execution>
+        </executions>
+      </plugin>
 ```
 
 ## Proposed alternative solutions
