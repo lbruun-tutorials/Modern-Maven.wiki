@@ -339,6 +339,8 @@ The file might look like this:
 
 Sometimes there is a need to expose information about the library at runtime: its version, its build time, etc.
 
+For more information see https://github.com/lbruun-tutorials/Modern-Maven/wiki/Signing-artifacts[Signing artifacts] in
+this Wiki.
 
 
 {nbsp} +
