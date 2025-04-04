@@ -10,9 +10,9 @@ For Maven Central there are currently, March 2025, two "frontends" for getting c
 image::https://github.com/user-attachments/assets/c558c9fc-a65c-459d-8fb1-ef8c7cd66f7f[Central]
 
 
-### Nexus2
+=== Nexus2
 
-This is the old "publishing interface" for Maven Central. It applies if your project was registered with Sonatype _before_ March 2024.
+This is the old "publishing interface" for Maven Central. It applies if your project was registered with Sonatype before March 2024.
 The URL you publish into either use a hostname of `s01.oss.sonatype.org` (projects after Feb 2021) or `oss.sonatype.org` (projects before Feb 2021).
 
 - The classic: https://maven.apache.org/plugins/maven-deploy-plugin/[Maven Deploy Plugin] (by the Maven Project) +
@@ -25,3 +25,14 @@ The URL you publish into either use a hostname of `s01.oss.sonatype.org` (projec
       standard Maven Deploy Plugin. It must be used as an Maven Extension (`<extension>true</extension>` in the plugin's config) because it needs to
       effectively replace Maven's own Deploy plugin.
 
+
+=== Central Portal API
+
+This is the new "publishing interface" for Maven Central. It applies if your project was registered with Sonatype after March 2024. 
+
+This interface no longer supports one-by-one file uploads so use of the standard Maven Deploy Plugin is no longer
+  an option. Likewide, the Nexus2 Staging Plugin is no longer an option. Instead, upload _must_ be done using their REST API 
+  which only supports bundle uploads. 
+  Luckily there is the [Central Publishing Maven Plugin](https://central.sonatype.org/publish/publish-portal-maven/) (by Sonatype) 
+  for your Maven workflow so you do not have to deal with the REST API. The plugin allow you to fully automate 
+  the release process if you so wish.
