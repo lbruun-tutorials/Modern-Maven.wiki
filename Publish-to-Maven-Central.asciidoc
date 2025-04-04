@@ -27,6 +27,8 @@ The URL you publish into either use a hostname of `s01.oss.sonatype.org` (projec
       standard Maven Deploy Plugin. It must be used as an Maven Extension (`<extension>true</extension>` in the plugin's config) because it needs to
       effectively replace Maven's own Deploy plugin.
 
+{nbsp} +
+{nbsp} +
 
 === Central Portal API interface
 
