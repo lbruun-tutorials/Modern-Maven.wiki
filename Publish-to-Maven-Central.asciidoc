@@ -12,7 +12,7 @@ image::https://github.com/user-attachments/assets/c558c9fc-a65c-459d-8fb1-ef8c7c
 
 ### Nexus2
 
-This is the old way "publishing frontend" for Maven Central. This applies if your project was registered with Sonatype _before:_ March 2024.
+This is the old "publishing interface" for Maven Central. It applies if your project was registered with Sonatype _before:_ March 2024.
 The URL you publish into either use a hostname of `s01.oss.sonatype.org` (projects after Feb 2021) or `oss.sonatype.org` (projects before Feb 2021).
 
 - The classic: https://maven.apache.org/plugins/maven-deploy-plugin/[Maven Deploy Plugin] +
