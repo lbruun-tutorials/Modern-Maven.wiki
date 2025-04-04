@@ -7,6 +7,13 @@ Sometimes it may be desirable for a library to make information about itself ava
 
 ## Solution
 
+Suppose you can have a source code file, i.e. `Foo.java` where values are just substituted, for example `"${project.version}"` --> 
+`"3.2.14"`. This would seem like the most obvious solution to the problem at hand. No need for "loading" the values from anywhere,
+they are merely in the source code itself. Very simple!
+
+However, this is actually tricky with traditional Maven Filtering which is designed to filter on resources, not source
+code files. But there is a solution:
+
 Use the [Templating Maven Plugin](https://www.mojohaus.org/templating-maven-plugin/). It was designed for exactly this purpose.
 
 Create Java source code file which exposes static information, for example like this `LibraryInfo` class:
