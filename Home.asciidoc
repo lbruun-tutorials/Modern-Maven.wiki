@@ -298,6 +298,15 @@ We disagree.
 {nbsp} +
 {nbsp} +
 
+== Recommendation 10: Use Template Maven Plugin for source code filtering
+
+Use case: Sometimes there is a need to expose information about the library at runtime: its version, its build time, etc.
+
+See https://github.com/lbruun-tutorials/Modern-Maven/wiki/Library-information[Library Information] in
+this Wiki for how to do this.
+
+See the <<examples>> for actual implementations.
+
 == Nice-to-have: enforce line endings
 
 Nothing to do with Maven, but ...
@@ -337,17 +346,6 @@ The file might look like this:
 *.jar             binary
 ```
 
-{nbsp} +
-{nbsp} +
-
-== Nice-to-have: Info class with static information about the library
-
-Sometimes there is a need to expose information about the library at runtime: its version, its build time, etc.
-
-See https://github.com/lbruun-tutorials/Modern-Maven/wiki/Library-information[Library Information] in
-this Wiki for how to do this.
-
-See the <<examples>> for actual implementations.
 
 {nbsp} +
 {nbsp} +
