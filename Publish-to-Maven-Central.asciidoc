@@ -7,7 +7,7 @@ Maven Central is "merely" a remote Remote Maven Repository, but a huge and impor
 
 For Maven Central there are currently, March 2025, two "frontends" for getting content into the repository:
 
-image::https://github.com/user-attachments/assets/1aeebc18-8a62-4c56-ac9e-2a98230b0318[sdf]
+image::https://github.com/user-attachments/assets/c558c9fc-a65c-459d-8fb1-ef8c7cd66f7f[Central]
 
 
 ### Nexus2
