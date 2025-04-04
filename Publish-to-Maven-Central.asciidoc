@@ -1,4 +1,11 @@
 
+Maven Central is owned and operated by https://sonatype.com[Sonatype]. It is also Sonatype which defines the https://central.sonatype.org/publish/requirements/[requirements] that apply before your artifact can be allowed into Maven Central.
+
+== Publishing
+
+Maven Central is "merely" a remote Remote Maven Repository, but a huge and important one. Maven project has described in quite some detail what the consuming side (the right-hand side in the below drawing) look like. However, when it comes to getting artifacts _into_ a Remote Maven Repository there is no defined or published standard. It is left to each Maven Repository solution to decide for its own. For example, you can imagine that a particular Remote Maven Repository implementation would only accept to get input via email.
+
+For Maven Central there are currently, March 2025, two "frontends" for getting content into the repository:
 
 image::https://github.com/user-attachments/assets/1aeebc18-8a62-4c56-ac9e-2a98230b0318[sdf]
 
