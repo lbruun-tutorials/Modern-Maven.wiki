@@ -1,4 +1,4 @@
-= Modern Maven
+
 :toc:
 :toclevels: 3
 :toc-placement!:
