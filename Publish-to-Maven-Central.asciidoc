@@ -9,3 +9,14 @@ For Maven Central there are currently, March 2025, two "frontends" for getting c
 
 image::https://github.com/user-attachments/assets/1aeebc18-8a62-4c56-ac9e-2a98230b0318[sdf]
 
+
+### Nexus2
+
+This is the old way "publishing frontend" for Maven Central. This applies if your project was registered with Sonatype _before:_ March 2024.
+The URL you publish into either use a hostname of `s01.oss.sonatype.org` (projects after Feb 2021) or `oss.sonatype.org` (projects before Feb 2021).
+
+- The classic: (https://maven.apache.org/plugins/maven-deploy-plugin/[Maven Deploy Plugin]
+      This will upload files one-by-one and is therefore not the most effective solution. It will also not allow
+      you to fully automate the process of getting your artifact published all the way into Central:
+      After the upload succeeds you will have to log into the OSSRH Web Site and "release" your artifact...
+      assuming it has passed validation.
