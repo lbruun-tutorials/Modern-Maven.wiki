@@ -163,7 +163,7 @@ public class LibraryInfo {
 ```
 
 
-Place the file in `src/main/java-templates/<classpath>/LibraryInfo.java`. I recommend to place the file in the package's root.
+Place the file in `src/main/java-templates/<classpath-as-path>/LibraryInfo.java`. Regarding the classpath, I recommend to place the file in the package's root.
 
 Apply plugin configuration to your POM:
 
@@ -196,11 +196,11 @@ Apply plugin configuration to your POM:
 
 ## Proposed alternative solutions
 
-
+Some other solutions to the problem that  .. and why I don't recommend them.
 
 ### Properties file 
 
-In your project,  create a template `library.properties`  (or whatever) file and have Maven replace its content at build time using 
+In your project, create a template `library.properties`  (or whatever) file and have Maven replace its content at build time using 
 [Resource Filtering](https://maven.apache.org/plugins/maven-resources-plugin/examples/filter.html).
 
 Then, at runtime this file must be loaded from classpath so as to present the information.
