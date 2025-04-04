@@ -307,6 +307,9 @@ this Wiki for how to do this.
 
 See the <<examples>> for actual implementations.
 
+{nbsp} +
+{nbsp} +
+
 == Nice-to-have: enforce line endings
 
 Nothing to do with Maven, but ...
