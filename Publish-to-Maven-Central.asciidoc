@@ -33,6 +33,6 @@ This is the new "publishing interface" for Maven Central. It applies if your pro
 This interface no longer supports one-by-one file uploads so use of the standard Maven Deploy Plugin is no longer
   an option. Likewide, the Nexus2 Staging Plugin is no longer an option. Instead, upload _must_ be done using their REST API 
   which only supports bundle uploads. 
-  Luckily there is the [Central Publishing Maven Plugin](https://central.sonatype.org/publish/publish-portal-maven/) (by Sonatype) 
+  Luckily there is the https://central.sonatype.org/publish/publish-portal-maven/[Central Publishing Maven Plugin] (by Sonatype) 
   for your Maven workflow so you do not have to deal with the REST API. The plugin allow you to fully automate 
   the release process if you so wish.
